@@ -219,3 +219,7 @@ loaded from. Versions before the key was added (0.4.0 and earlier) had an
 id that came from their folder, so moving from one of those to a newer
 version starts with an empty session: download a report of any review
 in progress first.
+
+## License
+
+Snippy is released under the [MIT License](LICENSE).
